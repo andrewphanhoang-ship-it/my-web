@@ -1,0 +1,36 @@
+.dynamic-button {
+    padding: 50px 30px;
+    
+
+ background-color: aqua;
+ color:white;
+ border: none;
+ border-radius: 5px;
+ cursor: pointer;
+ transition: background-color 0.3s ease, transform 2s ease; 
+
+}
+.dynamic-button:hover{
+    background-color: #45a049;
+    transform: translateY(-254px);
+
+}
+.dynamic-button:active{
+    background-color: #3e8e81;
+    transform: translateY(0);
+
+}
+.gay-button {
+    background-color: rgb(54, 54, 121);
+    cursor: pointer;
+    border-radius: 15px;
+    border: #45a049;
+
+}
+.gay-button::hover.gay-button::hover.start{
+    background-color: aqua;
+
+
+
+
+}
